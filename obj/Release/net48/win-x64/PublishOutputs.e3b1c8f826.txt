@@ -1,0 +1,3 @@
+C:\Users\vpannier\Downloads\WorkstationMonitor\publish\WorkstationMonitor.exe
+C:\Users\vpannier\Downloads\WorkstationMonitor\publish\WorkstationMonitor.exe.config
+C:\Users\vpannier\Downloads\WorkstationMonitor\publish\WorkstationMonitor.pdb

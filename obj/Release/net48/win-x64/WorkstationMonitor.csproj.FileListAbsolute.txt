@@ -1,0 +1,11 @@
+C:\Users\vpannier\Downloads\WorkstationMonitor\obj\Release\net48\win-x64\WorkstationMonitor.csproj.AssemblyReference.cache
+C:\Users\vpannier\Downloads\WorkstationMonitor\obj\Release\net48\win-x64\WorkstationMonitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vpannier\Downloads\WorkstationMonitor\obj\Release\net48\win-x64\WorkstationMonitor.AssemblyInfoInputs.cache
+C:\Users\vpannier\Downloads\WorkstationMonitor\obj\Release\net48\win-x64\WorkstationMonitor.AssemblyInfo.cs
+C:\Users\vpannier\Downloads\WorkstationMonitor\obj\Release\net48\win-x64\WorkstationMonitor.csproj.CoreCompileInputs.cache
+C:\Users\vpannier\Downloads\WorkstationMonitor\bin\Release\net48\win-x64\WorkstationMonitor.exe.config
+C:\Users\vpannier\Downloads\WorkstationMonitor\bin\Release\net48\win-x64\WorkstationMonitor.exe
+C:\Users\vpannier\Downloads\WorkstationMonitor\bin\Release\net48\win-x64\WorkstationMonitor.pdb
+C:\Users\vpannier\Downloads\WorkstationMonitor\obj\Release\net48\win-x64\WorkstationMonitor.exe
+C:\Users\vpannier\Downloads\WorkstationMonitor\obj\Release\net48\win-x64\WorkstationMonitor.pdb
+C:\Users\vpannier\Downloads\WorkstationMonitor\obj\Release\net48\win-x64\WorkstationMonitor.exe.config
